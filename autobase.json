@@ -760,6 +760,305 @@
       "options": ["Toyota FJ Cruiser", "Ford Bronco", "Jeep Wrangler", "Land Rover Defender"],
       "imageSource": "https://commons.wikimedia.org/wiki/File:Toyota-FJ-Cruiser-1.jpg",
       "imageLicense": "Public domain"
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/porsche-taycan.jpg?rev=badge-blur-1",
+      "name": "Porsche Taycan",
+      "options": ["Audi e-tron GT", "Porsche Panamera", "Porsche Taycan", "Tesla Model 3"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Porsche_Taycan_4S_79kWh_Front.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Vauxford",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/porsche-macan.jpg?rev=badge-blur-1",
+      "name": "Porsche Macan",
+      "options": ["Porsche Cayenne", "Audi Q5", "BMW X4", "Porsche Macan"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_4_IMG_2153.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Alexander-93",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/audi-q7.jpg?rev=badge-blur-1",
+      "name": "Audi Q7",
+      "options": ["Volkswagen Touareg", "Audi Q7", "BMW X7", "Volvo XC90"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_(cropped).jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Ethan Llamas",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/bmw-m4.jpg?rev=badge-blur-1",
+      "name": "BMW M4",
+      "options": ["Lexus RC F", "Audi RS5", "BMW M4", "BMW M3"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_BMW_M4_Competition_Automatic_3.0_Front.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Vauxford",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/bmw-z4.jpg?rev=badge-blur-1",
+      "name": "BMW Z4",
+      "options": ["Toyota Supra", "BMW Z4", "Mercedes-Benz SLK", "Audi TT Roadster"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_G29_Z4_M40i_(Facelift)_1X7A6946-with-less-seller-info.jpg",
+      "imageLicense": "CC BY 4.0",
+      "imageAuthor": "Alexander-93",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/mercedes-benz-sls-amg.jpg?rev=badge-blur-1",
+      "name": "Mercedes-Benz SLS AMG",
+      "options": ["Mercedes-Benz SLR McLaren", "Aston Martin DB11", "Mercedes-Benz SLS AMG", "Mercedes-AMG GT"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg",
+      "imageLicense": "CC BY-SA 3.0 de",
+      "imageAuthor": "M 93",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/volkswagen-beetle.jpg?rev=badge-blur-1",
+      "name": "Volkswagen Beetle",
+      "options": ["Porsche 356", "Renault 4CV", "Fiat 600", "Volkswagen Beetle"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageAuthor": "Vwexport1300",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/mini-cooper.jpg?rev=badge-blur-1",
+      "name": "Mini Cooper",
+      "options": ["Opel Adam", "Mini Cooper", "Citroen DS3", "Fiat 500"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mini_Hatch_(R56)_Cooper_S_(front)_and_BMW_E36-8_in_a_garage_(back).jpg",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageAuthor": "Jhojhoalmim",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/fiat-500.jpg?rev=badge-blur-1",
+      "name": "Fiat 500",
+      "options": ["Mini Cooper", "Smart Forfour", "Fiat 500", "Renault Twingo"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fiat_500_(2007)_02.JPG",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageAuthor": "Ad Meskens",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/ford-f-150-raptor.jpg?rev=badge-blur-1",
+      "name": "Ford F-150 Raptor",
+      "options": ["Ram 1500 TRX", "Chevrolet Silverado", "Toyota Tundra", "Ford F-150 Raptor"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Edit_-1-19_(54248040892)_(cropped).jpg",
+      "imageLicense": "CC BY 2.0",
+      "imageAuthor": "Dane from Metamora, Mi",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/ford-gt.jpg?rev=badge-blur-1",
+      "name": "Ford GT",
+      "options": ["Chevrolet Corvette C8", "Ford GT", "Ferrari 488", "McLaren 570S"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_GT_2018_and_Ford_GT_1968_at_Legendy_2019_in_Prague_(cropped).jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Jiří Sedláček",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/chevrolet-tahoe.jpg?rev=badge-blur-1",
+      "name": "Chevrolet Tahoe",
+      "options": ["Lincoln Navigator", "GMC Yukon", "Ford Expedition", "Chevrolet Tahoe"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Tahoe_RST,_front_3.7.22.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Kevauto",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/dodge-charger.jpg?rev=badge-blur-1",
+      "name": "Dodge Charger",
+      "options": ["Chevrolet Impala", "Ford Taurus", "Dodge Charger", "Chrysler 300C"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_Charger_SE.jpg",
+      "imageLicense": "Public domain",
+      "imageAuthor": "IFCAR",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/jeep-wrangler.jpg?rev=badge-blur-1",
+      "name": "Jeep Wrangler",
+      "options": ["Ford Bronco", "Mahindra Thar", "Jeep Wrangler", "Suzuki Jimny"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Jeep_Wrangler_Sahara_Unlimited_Multijet_2.1_Front.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Vauxford",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/hummer-h2.jpg?rev=badge-blur-1",
+      "name": "Hummer H2",
+      "options": ["Hummer H3", "Toyota Mega Cruiser", "AM General Humvee", "Hummer H2"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hummer_H2_(52891415542)_(cropped).jpg",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageAuthor": "Alexandre Prevot from Nancy, France",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/land-rover-defender.jpg?rev=badge-blur-1",
+      "name": "Land Rover Defender",
+      "options": ["Land Rover Defender", "Mercedes-Benz G-Class", "Ineos Grenadier", "UAZ Hunter"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_110_Station_Wagon_2016_-_left_side.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "DeFacto",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/range-rover-evoque.jpg?rev=badge-blur-1",
+      "name": "Range Rover Evoque",
+      "options": ["Range Rover Evoque", "Jaguar E-Pace", "Range Rover Velar", "Land Rover Discovery Sport"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_2.0.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Vauxford",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/jaguar-f-type.jpg?rev=badge-blur-1",
+      "name": "Jaguar F-Type",
+      "options": ["Maserati GranTurismo", "Jaguar F-Type", "Aston Martin Vantage", "Nissan 370Z"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Jaguar_F-Type_V6_R-Dynamic_Automatic_3.0_Front.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Vauxford",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/mclaren-720s.jpg?rev=badge-blur-1",
+      "name": "McLaren 720S",
+      "options": ["Ferrari 296 GTB", "McLaren 720S", "Lotus Evija", "McLaren P1"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_McLaren_720S_V8_S-A_4.0.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Vauxford",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/ferrari-testarossa.jpg?rev=badge-blur-1",
+      "name": "Ferrari Testarossa",
+      "options": ["BMW M1", "Ferrari 328", "Lamborghini Diablo", "Ferrari Testarossa"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_IMG_3043.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Alexander Migl",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/lamborghini-countach.jpg?rev=badge-blur-1",
+      "name": "Lamborghini Countach",
+      "options": ["Lamborghini Countach", "De Tomaso Pantera", "Lamborghini Diablo", "Lotus Esprit"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_-_Flickr_-_exfordy_(2)_(cropped-2).jpg",
+      "imageLicense": "CC BY 2.0",
+      "imageAuthor": "Brian Snelson from Hockley, Essex, England",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/lamborghini-urus.jpg?rev=badge-blur-1",
+      "name": "Lamborghini Urus",
+      "options": ["Audi RS Q8", "Lamborghini Urus", "Aston Martin DBX", "Ferrari Purosangue"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_SE_DSC_8524.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Alexander Migl",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/mazda-rx-7.jpg?rev=badge-blur-1",
+      "name": "Mazda RX-7",
+      "options": ["Mitsubishi 3000GT", "Toyota MR2", "Nissan 300ZX", "Mazda RX-7"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Mazda_RX-7_R2_in_Vintage_Red,_front_left_(Lime_Rock).jpg",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageAuthor": "Mr.choppers",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/honda-civic-type-r.jpg?rev=badge-blur-1",
+      "name": "Honda Civic Type R",
+      "options": ["Renault Megane RS", "Honda Civic Type R", "Subaru WRX STI", "Hyundai i30 N"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Honda_Civic_Type_R,_front_right,_06-15-2024.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "MercurySable99",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/toyota-rav4.jpg?rev=badge-blur-1",
+      "name": "Toyota RAV4",
+      "options": ["Nissan X-Trail", "Toyota RAV4", "Honda CR-V", "Mitsubishi Outlander"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof,_front_left.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Mr.choppers",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/hyundai-tucson.jpg?rev=badge-blur-1",
+      "name": "Hyundai Tucson",
+      "options": ["Haval Jolion", "Hyundai Santa Fe", "KIA Sorento", "Hyundai Tucson"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_1.6_T-GDI_PHEV_Prime_(IV)_%E2%80%93_f_05072025.jpg",
+      "imageLicense": "CC BY-SA 3.0 de",
+      "imageAuthor": "© M 93",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/volvo-xc90.jpg?rev=badge-blur-1",
+      "name": "Volvo XC90",
+      "options": ["Volvo XC90", "Volvo XC60", "Audi Q7", "Lincoln Aviator"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_XC90_T8_AWD_Plug-in_Hybrid_Plus_(II,_2._Facelift)_%E2%80%93_f_03102025.jpg",
+      "imageLicense": "CC BY-SA 3.0 de",
+      "imageAuthor": "© M 93",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/alpine-a110.jpg?rev=badge-blur-1",
+      "name": "Alpine A110",
+      "options": ["Alpine A110", "Alfa Romeo 4C", "Porsche Cayman", "Lotus Elise"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alpine_A110_Premiere_Edition.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Rolf Kranz",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/gaz-24-volga.jpg?rev=badge-blur-1",
+      "name": "GAZ-24 Volga",
+      "options": ["Lada 2103", "Moskvitch 412", "GAZ-21 Volga", "GAZ-24 Volga"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAZ-24_Volga_IMG_2816.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Alexander Migl",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
+    },
+    {
+      "imageUrl": "https://makmatovnickolai.github.io/GuessAutoQuizQuestions/images/quiz/uaz-patriot.jpg?rev=badge-blur-1",
+      "name": "UAZ Patriot",
+      "options": ["UAZ Hunter", "UAZ Patriot", "Chevrolet Niva", "Great Wall Hover"],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:UAZ_Patriot_(1).jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageAuthor": "Dogs.barking.duster.rolling",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageChanges": "Resized where needed, with logos and model text blurred."
     }
   ]
 }
